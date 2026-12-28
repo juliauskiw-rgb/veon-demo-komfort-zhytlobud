@@ -1,0 +1,28 @@
+/* Hallmark · shape: one tool, one zoom-out, one archive · genre: editorial · theme: custom · job: call · idea: "квадратний метр у масштабі" · vibe: "міліметровий папір, точність, великі вузькі числа"
+ * paper: #F3F5EE · accent: #76B72A · display: Sofia Sans Extra Condensed · body: Golos Text · hero: план-сітка з приміщенням справжньої площі · nav: темна смуга з якорями й телефоном · footer: темний, номер на всю ширину · imagery: client photos · signature: клітинка 1 м²
+ * axes: light/condensed/green · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: E, рух обмежено чотирма ефектами */
+:root {
+  --color-bg: #F3F5EE;
+  --color-text: #262A28;
+  --color-accent: #76B72A;
+  --color-deep: #2F6B1F;
+  --color-white: #FFFFFF;
+  --color-cell: rgb(243 245 238 / .55);
+  --color-soft: #E2E6DF;
+  --color-cells-dark: #5B635D;
+  --color-year: #A9B0A8;
+  --color-year-empty: #8A918B;
+  --color-accent-ink: #1B1F1C;
+  --line: rgb(38 42 40 / .13);
+  --muted: #565D58;
+  --muted-dark: #B9C0BA;
+  --font-display: "Sofia Sans Extra Condensed", "Sofia Fallback", "Arial Narrow", Impact, sans-serif;
+  --font-body: "Golos Text", "Golos Fallback", system-ui, sans-serif;
+  --radius: 0px;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur: 500ms;
+  --space: clamp(1rem, .4rem + 2.4vw, 3rem);
+  --container: 1440px;
+  --header-h: 72px;
+}
